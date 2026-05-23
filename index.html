@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Deadline Manager</title>
+    <link
+href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h1>📚 Student Deadline Manager</h1>
+            <p>Never miss your assignment deadlines</p>
+
+            <button id="themeToggle">
+    🌙 Dark Mode
+</button>
+        </header>
+
+        <!-- Add Assignment Form -->
+        <section class="task-form">
+
+            <h2>Add Assignment</h2>
+
+            <input
+                type="text"
+                id="title"
+                placeholder="Assignment Title"
+            />
+
+            <input
+                type="text"
+                id="subject"
+                placeholder="Subject Name"
+            />
+
+            <input
+                type="datetime-local"
+                id="deadline"
+            />
+
+            <select id="priority">
+                <option value="">Select Priority</option>
+                <option value="High">High</option>
+                <option value="Medium">Medium</option>
+                <option value="Low">Low</option>
+            </select>
+
+            <button id="addTaskBtn">
+                Add Assignment
+            </button>
+
+        </section>
+
+        <!-- Dashboard -->
+        <section class="dashboard">
+
+            <div class="card">
+                <h3>Pending</h3>
+                <p id="pendingCount">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Completed</h3>
+                <p id="completedCount">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Urgent</h3>
+                <p id="urgentCount">0</p>
+            </div>
+
+        </section>
+
+        <!-- Assignment List -->
+        <section class="assignment-section">
+
+            <h2>Your Assignments</h2>
+
+            <div id="taskContainer">
+
+                <!-- JS will add cards here -->
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
